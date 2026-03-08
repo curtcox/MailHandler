@@ -1,0 +1,13 @@
+node_modules
+.dist
+dist
+.astro
+.env
+.env.*
+artifacts
+report
+coverage
+.DS_Store
+
+# clerk configuration (can include secrets)
+/.clerk/
